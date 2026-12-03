@@ -8,7 +8,7 @@ const CONFIG = {
   phoneRaw: '8955264895',
   phoneDisplay: '+91 89552 64895',
   whatsappNumber: '918955264895',
-  bookingEmail: 'bookings@raocars.in',
+  bookingEmail: 'raocarsjpr@gmail.com',
   officeAddress: 'Jagatpura, Jaipur, Rajasthan 302017',
 };
 
