@@ -294,14 +294,14 @@ const FLEET = [
     fuel: 'Factory S-CNG + Petrol',
     seats: '5 Seats',
     packages: [
-      { label: '6 Hours', price: '₹1,000' },
-      { label: '12 Hours', price: '₹1,500' },
-      { label: '24 Hours', price: '₹2,500' },
+      { label: '6 Hours', price: '₹1,300' },
+      { label: '12 Hours', price: '₹1,700' },
+      { label: '24 Hours', price: '₹2,800' },
     ],
     summary:
       'Maximum mileage and unbeatable running cost with company-fitted S-CNG—perfect for long city commutes and budget-smart travel.',
     highlights: [
-      '6 Hours — ₹1,000 | 12 Hours — ₹1,500 | 24 Hours — ₹2,500',
+      '6 Hours — ₹1,300 | 12 Hours — ₹1,700 | 24 Hours — ₹2,800',
       'Company-Fitted S-CNG (30+ km/kg)',
       'Dual-Fuel Petrol Backup',
       'Fast KYC at Jagatpura Hub',
