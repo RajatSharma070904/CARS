@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="goldRing" x1="12" y1="12" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D9B97E" />
+      <stop offset="50%" stop-color="#A8844C" />
+      <stop offset="100%" stop-color="#E7CFA1" />
+    </linearGradient>
+    <linearGradient id="obsidianCore" x1="20" y1="16" x2="100" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E1E24" />
+      <stop offset="100%" stop-color="#0D0D10" />
+    </linearGradient>
+    <linearGradient id="crimsonSpeed" x1="30" y1="40" x2="92" y2="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E01E28" />
+      <stop offset="100%" stop-color="#A80F18" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Champagne Gold Crest Ring -->
+  <circle cx="60" cy="60" r="56" fill="url(#obsidianCore)" stroke="url(#goldRing)" stroke-width="2.5" />
+  <circle cx="60" cy="60" r="49" stroke="url(#goldRing)" stroke-width="0.75" stroke-opacity="0.55" />
+
+  <!-- Subtle Geometric Speed Arcs -->
+  <path d="M24 44 C36 28, 74 24, 92 34" stroke="url(#goldRing)" stroke-width="1.2" stroke-linecap="round" stroke-opacity="0.45" />
+  <path d="M28 84 C46 95, 82 92, 96 76" stroke="url(#crimsonSpeed)" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.85" />
+
+  <!-- Stylized R + A Monogram -->
+  <path d="M33 74 L33 42 L53 42 C60 42 64 46 64 52 C64 57.5 60.5 61 54.5 62 L65 74 L56.5 74 L47 62.5 L40.5 62.5 L40.5 74 Z M40.5 48.5 L40.5 56.5 L52 56.5 C55.2 56.5 57 54.8 57 52.5 C57 50.2 55.2 48.5 52 48.5 Z" fill="#FAF8F4" />
+
+  <!-- Crimson O / Apex Ring -->
+  <circle cx="77" cy="58" r="12.5" stroke="url(#crimsonSpeed)" stroke-width="5.2" />
+  <circle cx="77" cy="58" r="4.5" fill="url(#goldRing)" />
+
+  <!-- Subtle Hairline & CARS Micro Wordmark -->
+  <line x1="32" y1="83" x2="45" y2="83" stroke="url(#goldRing)" stroke-width="1" stroke-opacity="0.7" />
+  <line x1="75" y1="83" x2="88" y2="83" stroke="url(#goldRing)" stroke-width="1" stroke-opacity="0.7" />
+  <text x="60" y="86" text-anchor="middle" fill="#E7CFA1" font-family="Arial, Helvetica, sans-serif" font-size="7.2" font-weight="700" letter-spacing="3.2">CARS</text>
+</svg>
