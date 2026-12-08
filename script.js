@@ -210,8 +210,33 @@ const FLEET = [
     ],
   },
   {
-    id: 'innova-hycross',
+    id: 'suzuki-fronx',
     index: '09',
+    name: 'Maruti Suzuki Fronx',
+    category: 'suv',
+    categoryLabel: 'Coupe Compact SUV',
+    badge: 'New Arrival',
+    image: 'assets/cars/suzuki-fronx.png',
+    transmission: 'Manual / AMT',
+    fuel: 'Petrol / CNG',
+    seats: '5 Seats',
+    packages: [
+      { label: '6 Hours', price: '₹1,300' },
+      { label: '12 Hours', price: '₹1,700' },
+      { label: '24 Hours', price: '₹2,800' },
+    ],
+    summary:
+      'Sleek coupe-SUV styling with NEXA cabin refinement, high ground clearance, and flexible 6-hour, 12-hour, and 24-hour Jaipur plans.',
+    highlights: [
+      '6 Hours — ₹1,300 | 12 Hours — ₹1,700 | 24 Hours — ₹2,800',
+      'NEXA Coupe Crossover Styling',
+      'Wireless CarPlay & Rear AC Vents',
+      'Quick Jagatpura & Airport Pickup',
+    ],
+  },
+  {
+    id: 'innova-hycross',
+    index: '10',
     name: 'Toyota Innova Hycross ZX',
     category: 'luxury',
     categoryLabel: 'Executive MPV',
@@ -235,7 +260,7 @@ const FLEET = [
   },
   {
     id: 'hyundai-i20',
-    index: '10',
+    index: '11',
     name: 'Hyundai i20',
     category: 'hatchback',
     categoryLabel: 'Premium Hatchback',
@@ -259,7 +284,7 @@ const FLEET = [
   },
   {
     id: 'swift-petrol',
-    index: '11',
+    index: '12',
     name: 'Maruti Suzuki Swift (Petrol)',
     category: 'hatchback',
     categoryLabel: 'Agile City Hatchback',
@@ -284,7 +309,7 @@ const FLEET = [
   },
   {
     id: 'swift-cng',
-    index: '12',
+    index: '13',
     name: 'Maruti Suzuki Swift (CNG)',
     category: 'hatchback',
     categoryLabel: 'Eco City Hatchback',
@@ -309,7 +334,7 @@ const FLEET = [
   },
   {
     id: 'hyundai-i10',
-    index: '13',
+    index: '14',
     name: 'Hyundai Grand i10',
     category: 'hatchback',
     categoryLabel: 'Compact City Hatchback',
